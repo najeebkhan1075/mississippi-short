@@ -116,8 +116,39 @@ Ready:
 - NOT run locally. Reason: 13 stills at 0.5 scale already prove the world renders through the same bundle/scene path, and Hindenburg's identical `render-frames.mjs` already proved the 2K frame path on this VM (5/5 frames, 1440x2560). A local 2K test would take ~8 min of Chrome at 2K while Vasa renders; stills repeatedly pushed available memory to 170–290 MB, and that load OOM-killed Vasa's Chrome twice before. The Modal 50-frame test (per `modal/MODAL_PLAN.md`, with `npx remotion gpu` check first) is the right place for it.
 - Vasa was NOT disturbed: driver PID 1752 alive throughout, still on chunk c04 at the end of this work; no Vasa files touched; no local Mississippi render started. Memory recovered to ~1.6 GB available after each still batch.
 
-### Modal — still NOT started (as instructed)
-- No Modal app created, $0 spent, no token used. Next step: run on Modal per `modal/MODAL_PLAN.md` (32-core CPU, 50-frame test first, GPU verification, $30/month limit locked). Watchman: per-frame save + progress.json + 1-minute check + auto-restart on preemption.
+### Modal — launch attempted 2026-12-05 ~12:15 UTC — BLOCKED ON CLI AUTH (one browser step)
+- GitHub repo CREATED + PUSHED: https://github.com/najeebkhan1075/mississippi-short
+  (public, commits 9035ad0 + 1a21ea8 + a7237e5; 86 MB tracked, node_modules
+  symlink excluded; package-lock.json copied from Vasa, renamed to
+  mississippi-short). No workflow file in this repo, so no workflow scope
+  problem like Hindenburg.
+- `modal/modal_app.py` REWRITTEN (commit a7237e5): the old version could not
+  have worked — it assumed the project was already cloned in the image and
+  never bundled or served it. New version: image clones the public repo,
+  `npm ci`, `npx remotion browser ensure`; `render_range` bundles via
+  `bundle-only.mjs`, serves over HTTP on 127.0.0.1:8931, finds Chrome
+  Headless Shell, renders with `render-frames.mjs` to the Volume
+  (per-frame JPEG, resume from disk); new `gpu_check` function (T4) runs
+  `npx remotion gpu`; `stitch_and_mux` concats frames in order, encodes
+  CRF 16, muxes `audio/mix.wav`, runs `short_qa.py`; 1-minute `watchman`
+  reads `progress.json`. Import verified OK with Modal client 1.7.0.
+- Modal CLI INSTALLED: venv at `modal/.venv/` (gitignored), `modal 1.7.0`.
+  `modal token set --token-id … --token-secret …` is the auth path.
+- BLOCKER: `modal setup` from this VM fails with "Error: Could not connect
+  to the Modal server" (modal.com itself answers HTTP 200, so this is the
+  CLI's browser/gRPC auth flow, not the site being down); `modal token new`
+  prints no auth URL here either. No token exists on this VM
+  (no ~/.modal.toml). **Exact next step (parent/browser task): in the
+  device browser, signed in as najeebkhan1075 on modal.com, create an API
+  token (Modal dashboard → Settings → API tokens), then on this VM run:
+  `modal/.venv/bin/modal token set --token-id <id> --token-secret <secret> --verify`
+  — do NOT paste the secret into chat; use the Secure Vault / token-set
+  flow. Then: `modal deploy modal/modal_app.py`, `modal run modal_app.py::gpu_check`,
+  50-frame test `modal run modal_app.py::render_range --a 0 --b 49`, measure
+  real sec/frame, then full 2043-frame render, `stitch_and_mux`,
+  `modal volume get mississippi-frames mississippi-final.mp4 .`
+- $0 spent on Modal. Budget cap $30/month locked. Vasa NOT disturbed
+  (driver still on c05 at the end of this work).
 
 ## QA (to be completed after render)
 - [ ] All 41 chunks present with correct frame counts (2043 total)
