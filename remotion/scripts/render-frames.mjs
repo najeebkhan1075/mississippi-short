@@ -17,7 +17,18 @@ const [framesDir, range, compId = "MississippiShort"] = process.argv.slice(2);
 if (!framesDir || !range) throw new Error("usage: render-frames.mjs <framesDir> <a-b> [compId]");
 const serveUrl = process.env.SERVE_URL;
 if (!serveUrl) throw new Error("SERVE_URL env required");
-const browserExecutable = process.env.CHROME_BIN || undefined;
+const rawBrowserExecutable = process.env.CHROME_BIN || undefined;
+// Chrome 139+ blocks software WebGL without --enable-unsafe-swiftshader,
+// and Remotion 4.0.340 ChromiumOptions has no `args` field to pass it.
+// Wrap the Chrome binary so every launch gets the flag.
+let browserExecutable = rawBrowserExecutable;
+if (rawBrowserExecutable) {
+  const wrapper = "/tmp/chrome-swiftshader.sh";
+  fs.writeFileSync(wrapper, `#!/bin/sh\nexec "${rawBrowserExecutable.replace(/"/g, "")}" --enable-unsafe-swiftshader "$@"\n`);
+  fs.chmodSync(wrapper, 0o755);
+  browserExecutable = wrapper;
+  console.log(`Chrome wrapped for SwiftShader: ${wrapper}`);
+}
 const [A, B] = range.split("-").map(Number);
 const TOTAL = B - A + 1;
 fs.mkdirSync(framesDir, { recursive: true });
@@ -35,7 +46,7 @@ const writeProgress = () => {
 };
 if (missing.length === 0) { writeProgress(); console.log("all frames already saved — nothing to render"); process.exit(0); }
 
-const composition = await selectComposition({ serveUrl, id: compId, ...(browserExecutable ? { browserExecutable } : {}), chromiumOptions: { gl: "swiftshader", args: ["--enable-unsafe-swiftshader", "--use-angle=swiftshader"] } });
+const composition = await selectComposition({ serveUrl, id: compId, ...(browserExecutable ? { browserExecutable } : {}), chromiumOptions: { gl: "swangle" } });
 const t0 = Date.now();
 // Sub-batches of <=10 consecutive missing frames: a kill mid-batch loses
 // at most that batch, never the whole range.
@@ -53,7 +64,7 @@ for (const batch of batches) {
     scale: 1.3333, concurrency: 1, frameRange: [a, b],
     timeoutInMilliseconds: 180000,
     ...(browserExecutable ? { browserExecutable } : {}),
-    chromiumOptions: { gl: "swiftshader", args: ["--enable-unsafe-swiftshader", "--use-angle=swiftshader"] },
+    chromiumOptions: { gl: "swangle" },
     onFrameUpdate: (done, frame) => process.stdout.write(`\rframe ${frame} (${done}/${TOTAL} in range)`),
   });
   for (const f of batch) existing.add(f);
