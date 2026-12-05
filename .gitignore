@@ -10,3 +10,5 @@ voice/voice_raw*.wav
 modal/.venv/
 *.log
 .DS_Store
+node_modules
+remotion/node_modules
