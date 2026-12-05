@@ -35,7 +35,7 @@ const writeProgress = () => {
 };
 if (missing.length === 0) { writeProgress(); console.log("all frames already saved — nothing to render"); process.exit(0); }
 
-const composition = await selectComposition({ serveUrl, id: compId, ...(browserExecutable ? { browserExecutable } : {}), chromiumOptions: { gl: "angle" } });
+const composition = await selectComposition({ serveUrl, id: compId, ...(browserExecutable ? { browserExecutable } : {}), chromiumOptions: { gl: "swiftshader", args: ["--enable-unsafe-swiftshader", "--use-angle=swiftshader"] } });
 const t0 = Date.now();
 // Sub-batches of <=10 consecutive missing frames: a kill mid-batch loses
 // at most that batch, never the whole range.
@@ -53,7 +53,7 @@ for (const batch of batches) {
     scale: 1.3333, concurrency: 1, frameRange: [a, b],
     timeoutInMilliseconds: 180000,
     ...(browserExecutable ? { browserExecutable } : {}),
-    chromiumOptions: { gl: "angle" },
+    chromiumOptions: { gl: "swiftshader", args: ["--enable-unsafe-swiftshader", "--use-angle=swiftshader"] },
     onFrameUpdate: (done, frame) => process.stdout.write(`\rframe ${frame} (${done}/${TOTAL} in range)`),
   });
   for (const f of batch) existing.add(f);
