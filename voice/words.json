@@ -1,0 +1,1282 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.142
+ },
+ {
+  "word": "morning",
+  "start": 0.182,
+  "end": 0.465
+ },
+ {
+  "word": "in",
+  "start": 0.505,
+  "end": 0.611
+ },
+ {
+  "word": "eighteen",
+  "start": 0.651,
+  "end": 0.97
+ },
+ {
+  "word": "twelve,",
+  "start": 1.01,
+  "end": 1.293
+ },
+ {
+  "word": "the",
+  "start": 1.333,
+  "end": 1.474
+ },
+ {
+  "word": "biggest",
+  "start": 1.514,
+  "end": 1.798
+ },
+ {
+  "word": "river",
+  "start": 1.838,
+  "end": 2.05
+ },
+ {
+  "word": "in",
+  "start": 2.09,
+  "end": 2.196
+ },
+ {
+  "word": "America",
+  "start": 2.236,
+  "end": 2.519
+ },
+ {
+  "word": "turned",
+  "start": 2.559,
+  "end": 2.807
+ },
+ {
+  "word": "around",
+  "start": 2.847,
+  "end": 3.095
+ },
+ {
+  "word": "and",
+  "start": 3.135,
+  "end": 3.277
+ },
+ {
+  "word": "flowed",
+  "start": 3.317,
+  "end": 3.565
+ },
+ {
+  "word": "backwards.",
+  "start": 3.605,
+  "end": 3.994
+ },
+ {
+  "word": "New",
+  "start": 3.994,
+  "end": 4.17
+ },
+ {
+  "word": "Madrid,",
+  "start": 4.21,
+  "end": 4.564
+ },
+ {
+  "word": "Missouri,",
+  "start": 4.604,
+  "end": 5.045
+ },
+ {
+  "word": "February",
+  "start": 5.085,
+  "end": 5.482
+ },
+ {
+  "word": "seventh,",
+  "start": 5.522,
+  "end": 5.919
+ },
+ {
+  "word": "eighteen",
+  "start": 5.959,
+  "end": 6.357
+ },
+ {
+  "word": "twelve.",
+  "start": 6.397,
+  "end": 6.75
+ },
+ {
+  "word": "The",
+  "start": 6.75,
+  "end": 6.895
+ },
+ {
+  "word": "Mississippi",
+  "start": 6.935,
+  "end": 7.369
+ },
+ {
+  "word": "had",
+  "start": 7.409,
+  "end": 7.553
+ },
+ {
+  "word": "carried",
+  "start": 7.593,
+  "end": 7.883
+ },
+ {
+  "word": "water",
+  "start": 7.923,
+  "end": 8.14
+ },
+ {
+  "word": "south",
+  "start": 8.18,
+  "end": 8.397
+ },
+ {
+  "word": "to",
+  "start": 8.437,
+  "end": 8.546
+ },
+ {
+  "word": "the",
+  "start": 8.586,
+  "end": 8.73
+ },
+ {
+  "word": "Gulf",
+  "start": 8.77,
+  "end": 8.951
+ },
+ {
+  "word": "for",
+  "start": 8.991,
+  "end": 9.136
+ },
+ {
+  "word": "thousands",
+  "start": 9.176,
+  "end": 9.538
+ },
+ {
+  "word": "of",
+  "start": 9.578,
+  "end": 9.686
+ },
+ {
+  "word": "years.",
+  "start": 9.726,
+  "end": 9.98
+ },
+ {
+  "word": "The",
+  "start": 9.98,
+  "end": 10.128
+ },
+ {
+  "word": "town",
+  "start": 10.168,
+  "end": 10.353
+ },
+ {
+  "word": "beside",
+  "start": 10.393,
+  "end": 10.652
+ },
+ {
+  "word": "it",
+  "start": 10.692,
+  "end": 10.803
+ },
+ {
+  "word": "had",
+  "start": 10.843,
+  "end": 10.991
+ },
+ {
+  "word": "about",
+  "start": 11.031,
+  "end": 11.254
+ },
+ {
+  "word": "a",
+  "start": 11.294,
+  "end": 11.368
+ },
+ {
+  "word": "thousand",
+  "start": 11.408,
+  "end": 11.741
+ },
+ {
+  "word": "people.",
+  "start": 11.781,
+  "end": 12.077
+ },
+ {
+  "word": "At",
+  "start": 12.077,
+  "end": 12.179
+ },
+ {
+  "word": "three",
+  "start": 12.219,
+  "end": 12.422
+ },
+ {
+  "word": "in",
+  "start": 12.462,
+  "end": 12.564
+ },
+ {
+  "word": "the",
+  "start": 12.604,
+  "end": 12.74
+ },
+ {
+  "word": "morning,",
+  "start": 12.78,
+  "end": 13.085
+ },
+ {
+  "word": "the",
+  "start": 13.125,
+  "end": 13.261
+ },
+ {
+  "word": "ground",
+  "start": 13.301,
+  "end": 13.538
+ },
+ {
+  "word": "shook,",
+  "start": 13.578,
+  "end": 13.816
+ },
+ {
+  "word": "the",
+  "start": 13.856,
+  "end": 13.991
+ },
+ {
+  "word": "third",
+  "start": 14.031,
+  "end": 14.235
+ },
+ {
+  "word": "great",
+  "start": 14.275,
+  "end": 14.478
+ },
+ {
+  "word": "earthquake",
+  "start": 14.518,
+  "end": 14.891
+ },
+ {
+  "word": "in",
+  "start": 14.931,
+  "end": 15.033
+ },
+ {
+  "word": "less",
+  "start": 15.073,
+  "end": 15.243
+ },
+ {
+  "word": "than",
+  "start": 15.283,
+  "end": 15.452
+ },
+ {
+  "word": "two",
+  "start": 15.492,
+  "end": 15.628
+ },
+ {
+  "word": "months.",
+  "start": 15.668,
+  "end": 15.939
+ },
+ {
+  "word": "Riverbanks",
+  "start": 15.939,
+  "end": 16.637
+ },
+ {
+  "word": "caved",
+  "start": 16.677,
+  "end": 17.058
+ },
+ {
+  "word": "in.",
+  "start": 17.098,
+  "end": 17.352
+ },
+ {
+  "word": "Islands",
+  "start": 17.352,
+  "end": 17.804
+ },
+ {
+  "word": "disappeared.",
+  "start": 17.844,
+  "end": 18.58
+ },
+ {
+  "word": "The",
+  "start": 18.58,
+  "end": 18.721
+ },
+ {
+  "word": "water",
+  "start": 18.761,
+  "end": 18.974
+ },
+ {
+  "word": "turned",
+  "start": 19.014,
+  "end": 19.262
+ },
+ {
+  "word": "brown,",
+  "start": 19.302,
+  "end": 19.551
+ },
+ {
+  "word": "whirlpools",
+  "start": 19.591,
+  "end": 19.981
+ },
+ {
+  "word": "opened,",
+  "start": 20.021,
+  "end": 20.304
+ },
+ {
+  "word": "and",
+  "start": 20.344,
+  "end": 20.486
+ },
+ {
+  "word": "two",
+  "start": 20.526,
+  "end": 20.668
+ },
+ {
+  "word": "temporary",
+  "start": 20.708,
+  "end": 21.063
+ },
+ {
+  "word": "waterfalls",
+  "start": 21.103,
+  "end": 21.493
+ },
+ {
+  "word": "appeared",
+  "start": 21.533,
+  "end": 21.852
+ },
+ {
+  "word": "in",
+  "start": 21.892,
+  "end": 21.998
+ },
+ {
+  "word": "the",
+  "start": 22.038,
+  "end": 22.18
+ },
+ {
+  "word": "river.",
+  "start": 22.22,
+  "end": 22.468
+ },
+ {
+  "word": "Boats",
+  "start": 22.468,
+  "end": 22.761
+ },
+ {
+  "word": "were",
+  "start": 22.801,
+  "end": 23.045
+ },
+ {
+  "word": "thrown",
+  "start": 23.085,
+  "end": 23.427
+ },
+ {
+  "word": "over",
+  "start": 23.467,
+  "end": 23.711
+ },
+ {
+  "word": "the",
+  "start": 23.751,
+  "end": 23.947
+ },
+ {
+  "word": "falls.",
+  "start": 23.987,
+  "end": 24.328
+ },
+ {
+  "word": "And",
+  "start": 24.328,
+  "end": 24.501
+ },
+ {
+  "word": "the",
+  "start": 24.541,
+  "end": 24.714
+ },
+ {
+  "word": "river,",
+  "start": 24.754,
+  "end": 25.056
+ },
+ {
+  "word": "blocked",
+  "start": 25.096,
+  "end": 25.441
+ },
+ {
+  "word": "by",
+  "start": 25.481,
+  "end": 25.61
+ },
+ {
+  "word": "rising",
+  "start": 25.65,
+  "end": 25.952
+ },
+ {
+  "word": "land,",
+  "start": 25.992,
+  "end": 26.251
+ },
+ {
+  "word": "began",
+  "start": 26.291,
+  "end": 26.55
+ },
+ {
+  "word": "to",
+  "start": 26.59,
+  "end": 26.72
+ },
+ {
+  "word": "flow",
+  "start": 26.76,
+  "end": 26.975
+ },
+ {
+  "word": "the",
+  "start": 27.015,
+  "end": 27.188
+ },
+ {
+  "word": "wrong",
+  "start": 27.228,
+  "end": 27.487
+ },
+ {
+  "word": "way.",
+  "start": 27.527,
+  "end": 27.743
+ },
+ {
+  "word": "For",
+  "start": 27.743,
+  "end": 27.909
+ },
+ {
+  "word": "several",
+  "start": 27.949,
+  "end": 28.281
+ },
+ {
+  "word": "hours,",
+  "start": 28.321,
+  "end": 28.612
+ },
+ {
+  "word": "the",
+  "start": 28.652,
+  "end": 28.819
+ },
+ {
+  "word": "Mississippi",
+  "start": 28.859,
+  "end": 29.357
+ },
+ {
+  "word": "ran",
+  "start": 29.397,
+  "end": 29.564
+ },
+ {
+  "word": "backwards,",
+  "start": 29.604,
+  "end": 30.061
+ },
+ {
+  "word": "north,",
+  "start": 30.101,
+  "end": 30.392
+ },
+ {
+  "word": "away",
+  "start": 30.432,
+  "end": 30.64
+ },
+ {
+  "word": "from",
+  "start": 30.68,
+  "end": 30.887
+ },
+ {
+  "word": "the",
+  "start": 30.927,
+  "end": 31.094
+ },
+ {
+  "word": "sea.",
+  "start": 31.134,
+  "end": 31.342
+ },
+ {
+  "word": "Luckily,",
+  "start": 31.342,
+  "end": 31.698
+ },
+ {
+  "word": "the",
+  "start": 31.738,
+  "end": 31.897
+ },
+ {
+  "word": "town",
+  "start": 31.937,
+  "end": 32.135
+ },
+ {
+  "word": "was",
+  "start": 32.175,
+  "end": 32.334
+ },
+ {
+  "word": "small,",
+  "start": 32.374,
+  "end": 32.651
+ },
+ {
+  "word": "so",
+  "start": 32.691,
+  "end": 32.81
+ },
+ {
+  "word": "far",
+  "start": 32.85,
+  "end": 33.009
+ },
+ {
+  "word": "fewer",
+  "start": 33.049,
+  "end": 33.286
+ },
+ {
+  "word": "people",
+  "start": 33.326,
+  "end": 33.604
+ },
+ {
+  "word": "died",
+  "start": 33.644,
+  "end": 33.842
+ },
+ {
+  "word": "than",
+  "start": 33.882,
+  "end": 34.08
+ },
+ {
+  "word": "in",
+  "start": 34.12,
+  "end": 34.239
+ },
+ {
+  "word": "a",
+  "start": 34.279,
+  "end": 34.359
+ },
+ {
+  "word": "big",
+  "start": 34.399,
+  "end": 34.557
+ },
+ {
+  "word": "city.",
+  "start": 34.597,
+  "end": 34.835
+ },
+ {
+  "word": "Unluckily,",
+  "start": 34.835,
+  "end": 35.25
+ },
+ {
+  "word": "New",
+  "start": 35.29,
+  "end": 35.441
+ },
+ {
+  "word": "Madrid",
+  "start": 35.481,
+  "end": 35.746
+ },
+ {
+  "word": "was",
+  "start": 35.786,
+  "end": 35.937
+ },
+ {
+  "word": "destroyed,",
+  "start": 35.977,
+  "end": 36.392
+ },
+ {
+  "word": "and",
+  "start": 36.432,
+  "end": 36.583
+ },
+ {
+  "word": "about",
+  "start": 36.623,
+  "end": 36.849
+ },
+ {
+  "word": "a",
+  "start": 36.889,
+  "end": 36.965
+ },
+ {
+  "word": "thousand",
+  "start": 37.005,
+  "end": 37.345
+ },
+ {
+  "word": "people",
+  "start": 37.385,
+  "end": 37.649
+ },
+ {
+  "word": "are",
+  "start": 37.689,
+  "end": 37.84
+ },
+ {
+  "word": "believed",
+  "start": 37.88,
+  "end": 38.22
+ },
+ {
+  "word": "dead.",
+  "start": 38.26,
+  "end": 38.486
+ },
+ {
+  "word": "The",
+  "start": 38.486,
+  "end": 38.679
+ },
+ {
+  "word": "ground",
+  "start": 38.719,
+  "end": 39.055
+ },
+ {
+  "word": "under",
+  "start": 39.095,
+  "end": 39.383
+ },
+ {
+  "word": "the",
+  "start": 39.423,
+  "end": 39.616
+ },
+ {
+  "word": "river",
+  "start": 39.656,
+  "end": 39.944
+ },
+ {
+  "word": "moved.",
+  "start": 39.984,
+  "end": 40.32
+ },
+ {
+  "word": "Some",
+  "start": 40.32,
+  "end": 40.647
+ },
+ {
+  "word": "rose",
+  "start": 40.687,
+  "end": 41.013
+ },
+ {
+  "word": "like",
+  "start": 41.053,
+  "end": 41.38
+ },
+ {
+  "word": "a",
+  "start": 41.42,
+  "end": 41.55
+ },
+ {
+  "word": "dam.",
+  "start": 41.59,
+  "end": 41.917
+ },
+ {
+  "word": "Some",
+  "start": 41.917,
+  "end": 42.206
+ },
+ {
+  "word": "sank",
+  "start": 42.246,
+  "end": 42.536
+ },
+ {
+  "word": "like",
+  "start": 42.576,
+  "end": 42.865
+ },
+ {
+  "word": "a",
+  "start": 42.905,
+  "end": 43.021
+ },
+ {
+  "word": "bowl.",
+  "start": 43.061,
+  "end": 43.408
+ },
+ {
+  "word": "Water",
+  "start": 43.408,
+  "end": 43.632
+ },
+ {
+  "word": "always",
+  "start": 43.672,
+  "end": 43.932
+ },
+ {
+  "word": "runs",
+  "start": 43.972,
+  "end": 44.159
+ },
+ {
+  "word": "downhill,",
+  "start": 44.199,
+  "end": 44.571
+ },
+ {
+  "word": "so",
+  "start": 44.611,
+  "end": 44.723
+ },
+ {
+  "word": "when",
+  "start": 44.763,
+  "end": 44.949
+ },
+ {
+  "word": "the",
+  "start": 44.989,
+  "end": 45.138
+ },
+ {
+  "word": "downhill",
+  "start": 45.178,
+  "end": 45.513
+ },
+ {
+  "word": "changed",
+  "start": 45.553,
+  "end": 45.851
+ },
+ {
+  "word": "direction,",
+  "start": 45.891,
+  "end": 46.3
+ },
+ {
+  "word": "the",
+  "start": 46.34,
+  "end": 46.489
+ },
+ {
+  "word": "river",
+  "start": 46.529,
+  "end": 46.753
+ },
+ {
+  "word": "followed.",
+  "start": 46.793,
+  "end": 47.165
+ },
+ {
+  "word": "It",
+  "start": 47.165,
+  "end": 47.284
+ },
+ {
+  "word": "is",
+  "start": 47.324,
+  "end": 47.442
+ },
+ {
+  "word": "like",
+  "start": 47.482,
+  "end": 47.679
+ },
+ {
+  "word": "shaking",
+  "start": 47.719,
+  "end": 48.035
+ },
+ {
+  "word": "a",
+  "start": 48.075,
+  "end": 48.154
+ },
+ {
+  "word": "bowl",
+  "start": 48.194,
+  "end": 48.391
+ },
+ {
+  "word": "of",
+  "start": 48.431,
+  "end": 48.549
+ },
+ {
+  "word": "water,",
+  "start": 48.589,
+  "end": 48.866
+ },
+ {
+  "word": "the",
+  "start": 48.906,
+  "end": 49.064
+ },
+ {
+  "word": "water",
+  "start": 49.104,
+  "end": 49.34
+ },
+ {
+  "word": "sloshes",
+  "start": 49.38,
+  "end": 49.696
+ },
+ {
+  "word": "to",
+  "start": 49.736,
+  "end": 49.854
+ },
+ {
+  "word": "the",
+  "start": 49.894,
+  "end": 50.052
+ },
+ {
+  "word": "side",
+  "start": 50.092,
+  "end": 50.289
+ },
+ {
+  "word": "that",
+  "start": 50.329,
+  "end": 50.527
+ },
+ {
+  "word": "drops.",
+  "start": 50.567,
+  "end": 50.843
+ },
+ {
+  "word": "After",
+  "start": 50.843,
+  "end": 51.033
+ },
+ {
+  "word": "that,",
+  "start": 51.073,
+  "end": 51.262
+ },
+ {
+  "word": "scientists",
+  "start": 51.302,
+  "end": 51.65
+ },
+ {
+  "word": "learned",
+  "start": 51.69,
+  "end": 51.943
+ },
+ {
+  "word": "that",
+  "start": 51.983,
+  "end": 52.141
+ },
+ {
+  "word": "earthquakes",
+  "start": 52.181,
+  "end": 52.56
+ },
+ {
+  "word": "can",
+  "start": 52.6,
+  "end": 52.727
+ },
+ {
+  "word": "happen",
+  "start": 52.767,
+  "end": 52.988
+ },
+ {
+  "word": "far",
+  "start": 53.028,
+  "end": 53.155
+ },
+ {
+  "word": "from",
+  "start": 53.195,
+  "end": 53.353
+ },
+ {
+  "word": "the",
+  "start": 53.393,
+  "end": 53.519
+ },
+ {
+  "word": "ocean,",
+  "start": 53.559,
+  "end": 53.78
+ },
+ {
+  "word": "in",
+  "start": 53.82,
+  "end": 53.915
+ },
+ {
+  "word": "the",
+  "start": 53.955,
+  "end": 54.082
+ },
+ {
+  "word": "middle",
+  "start": 54.122,
+  "end": 54.343
+ },
+ {
+  "word": "of",
+  "start": 54.383,
+  "end": 54.478
+ },
+ {
+  "word": "a",
+  "start": 54.518,
+  "end": 54.581
+ },
+ {
+  "word": "continent.",
+  "start": 54.621,
+  "end": 54.969
+ },
+ {
+  "word": "The",
+  "start": 54.969,
+  "end": 55.14
+ },
+ {
+  "word": "New",
+  "start": 55.18,
+  "end": 55.35
+ },
+ {
+  "word": "Madrid",
+  "start": 55.39,
+  "end": 55.69
+ },
+ {
+  "word": "fault",
+  "start": 55.73,
+  "end": 55.986
+ },
+ {
+  "word": "is",
+  "start": 56.026,
+  "end": 56.154
+ },
+ {
+  "word": "still",
+  "start": 56.194,
+  "end": 56.45
+ },
+ {
+  "word": "watched",
+  "start": 56.49,
+  "end": 56.832
+ },
+ {
+  "word": "today.",
+  "start": 56.872,
+  "end": 57.171
+ },
+ {
+  "word": "The",
+  "start": 57.171,
+  "end": 57.316
+ },
+ {
+  "word": "water",
+  "start": 57.356,
+  "end": 57.572
+ },
+ {
+  "word": "that",
+  "start": 57.612,
+  "end": 57.792
+ },
+ {
+  "word": "ran",
+  "start": 57.832,
+  "end": 57.977
+ },
+ {
+  "word": "backwards",
+  "start": 58.017,
+  "end": 58.377
+ },
+ {
+  "word": "had",
+  "start": 58.417,
+  "end": 58.562
+ },
+ {
+  "word": "to",
+  "start": 58.602,
+  "end": 58.71
+ },
+ {
+  "word": "go",
+  "start": 58.75,
+  "end": 58.858
+ },
+ {
+  "word": "somewhere.",
+  "start": 58.898,
+  "end": 59.295
+ },
+ {
+  "word": "It",
+  "start": 59.295,
+  "end": 59.415
+ },
+ {
+  "word": "filled",
+  "start": 59.455,
+  "end": 59.737
+ },
+ {
+  "word": "a",
+  "start": 59.777,
+  "end": 59.857
+ },
+ {
+  "word": "sunken",
+  "start": 59.897,
+  "end": 60.178
+ },
+ {
+  "word": "stretch",
+  "start": 60.218,
+  "end": 60.54
+ },
+ {
+  "word": "of",
+  "start": 60.58,
+  "end": 60.7
+ },
+ {
+  "word": "land",
+  "start": 60.74,
+  "end": 60.941
+ },
+ {
+  "word": "and",
+  "start": 60.981,
+  "end": 61.142
+ },
+ {
+  "word": "made",
+  "start": 61.182,
+  "end": 61.383
+ },
+ {
+  "word": "a",
+  "start": 61.423,
+  "end": 61.503
+ },
+ {
+  "word": "new",
+  "start": 61.543,
+  "end": 61.704
+ },
+ {
+  "word": "lake,",
+  "start": 61.744,
+  "end": 61.985
+ },
+ {
+  "word": "Reelfoot",
+  "start": 62.025,
+  "end": 62.386
+ },
+ {
+  "word": "Lake,",
+  "start": 62.426,
+  "end": 62.668
+ },
+ {
+  "word": "eighteen",
+  "start": 62.708,
+  "end": 63.069
+ },
+ {
+  "word": "miles",
+  "start": 63.109,
+  "end": 63.35
+ },
+ {
+  "word": "long.",
+  "start": 63.39,
+  "end": 63.631
+ },
+ {
+  "word": "Two",
+  "start": 63.631,
+  "end": 63.776
+ },
+ {
+  "word": "hundred",
+  "start": 63.816,
+  "end": 64.104
+ },
+ {
+  "word": "years",
+  "start": 64.144,
+  "end": 64.361
+ },
+ {
+  "word": "later,",
+  "start": 64.401,
+  "end": 64.654
+ },
+ {
+  "word": "it",
+  "start": 64.694,
+  "end": 64.802
+ },
+ {
+  "word": "is",
+  "start": 64.842,
+  "end": 64.95
+ },
+ {
+  "word": "still",
+  "start": 64.99,
+  "end": 65.207
+ },
+ {
+  "word": "there,",
+  "start": 65.247,
+  "end": 65.5
+ },
+ {
+  "word": "trees",
+  "start": 65.54,
+  "end": 65.756
+ },
+ {
+  "word": "that",
+  "start": 65.796,
+  "end": 65.977
+ },
+ {
+  "word": "stood",
+  "start": 66.017,
+  "end": 66.233
+ },
+ {
+  "word": "on",
+  "start": 66.273,
+  "end": 66.381
+ },
+ {
+  "word": "dry",
+  "start": 66.421,
+  "end": 66.566
+ },
+ {
+  "word": "land",
+  "start": 66.606,
+  "end": 66.786
+ },
+ {
+  "word": "now",
+  "start": 66.826,
+  "end": 66.971
+ },
+ {
+  "word": "rising",
+  "start": 67.011,
+  "end": 67.263
+ },
+ {
+  "word": "out",
+  "start": 67.303,
+  "end": 67.448
+ },
+ {
+  "word": "of",
+  "start": 67.488,
+  "end": 67.596
+ },
+ {
+  "word": "the",
+  "start": 67.636,
+  "end": 67.78
+ },
+ {
+  "word": "water.",
+  "start": 67.82,
+  "end": 68.073
+ }
+]

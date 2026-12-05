@@ -1,0 +1,12 @@
+node_modules/
+remotion/node_modules/
+remotion/tmp/
+remotion/stills/
+out/
+tmp/
+audio/_cache/
+audio/__pycache__/
+voice/voice_raw*.wav
+modal/.venv/
+*.log
+.DS_Store

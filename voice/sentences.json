@@ -1,0 +1,168 @@
+{
+ "full_duration": 68.073083,
+ "sentence_sum_raw": 72.282624,
+ "scale": 0.9417627533831644,
+ "sentences": [
+  {
+   "sentence": "One morning in eighteen twelve, the biggest river in America turned around and flowed backwards.",
+   "start": 0.0,
+   "end": 3.994,
+   "duration": 3.994,
+   "words": 15
+  },
+  {
+   "sentence": "New Madrid, Missouri, February seventh, eighteen twelve.",
+   "start": 3.994,
+   "end": 6.75,
+   "duration": 2.756,
+   "words": 7
+  },
+  {
+   "sentence": "The Mississippi had carried water south to the Gulf for thousands of years.",
+   "start": 6.75,
+   "end": 9.98,
+   "duration": 3.23,
+   "words": 13
+  },
+  {
+   "sentence": "The town beside it had about a thousand people.",
+   "start": 9.98,
+   "end": 12.077,
+   "duration": 2.097,
+   "words": 9
+  },
+  {
+   "sentence": "At three in the morning, the ground shook, the third great earthquake in less than two months.",
+   "start": 12.077,
+   "end": 15.939,
+   "duration": 3.862,
+   "words": 17
+  },
+  {
+   "sentence": "Riverbanks caved in.",
+   "start": 15.939,
+   "end": 17.352,
+   "duration": 1.412,
+   "words": 3
+  },
+  {
+   "sentence": "Islands disappeared.",
+   "start": 17.352,
+   "end": 18.58,
+   "duration": 1.228,
+   "words": 2
+  },
+  {
+   "sentence": "The water turned brown, whirlpools opened, and two temporary waterfalls appeared in the river.",
+   "start": 18.58,
+   "end": 22.468,
+   "duration": 3.889,
+   "words": 14
+  },
+  {
+   "sentence": "Boats were thrown over the falls.",
+   "start": 22.468,
+   "end": 24.328,
+   "duration": 1.86,
+   "words": 6
+  },
+  {
+   "sentence": "And the river, blocked by rising land, began to flow the wrong way.",
+   "start": 24.328,
+   "end": 27.743,
+   "duration": 3.414,
+   "words": 13
+  },
+  {
+   "sentence": "For several hours, the Mississippi ran backwards, north, away from the sea.",
+   "start": 27.743,
+   "end": 31.342,
+   "duration": 3.599,
+   "words": 12
+  },
+  {
+   "sentence": "Luckily, the town was small, so far fewer people died than in a big city.",
+   "start": 31.342,
+   "end": 34.835,
+   "duration": 3.493,
+   "words": 15
+  },
+  {
+   "sentence": "Unluckily, New Madrid was destroyed, and about a thousand people are believed dead.",
+   "start": 34.835,
+   "end": 38.486,
+   "duration": 3.651,
+   "words": 13
+  },
+  {
+   "sentence": "The ground under the river moved.",
+   "start": 38.486,
+   "end": 40.32,
+   "duration": 1.834,
+   "words": 6
+  },
+  {
+   "sentence": "Some rose like a dam.",
+   "start": 40.32,
+   "end": 41.917,
+   "duration": 1.597,
+   "words": 5
+  },
+  {
+   "sentence": "Some sank like a bowl.",
+   "start": 41.917,
+   "end": 43.408,
+   "duration": 1.491,
+   "words": 5
+  },
+  {
+   "sentence": "Water always runs downhill, so when the downhill changed direction, the river followed.",
+   "start": 43.408,
+   "end": 47.165,
+   "duration": 3.757,
+   "words": 13
+  },
+  {
+   "sentence": "It is like shaking a bowl of water, the water sloshes to the side that drops.",
+   "start": 47.165,
+   "end": 50.843,
+   "duration": 3.678,
+   "words": 16
+  },
+  {
+   "sentence": "After that, scientists learned that earthquakes can happen far from the ocean, in the middle of a continent.",
+   "start": 50.843,
+   "end": 54.969,
+   "duration": 4.126,
+   "words": 18
+  },
+  {
+   "sentence": "The New Madrid fault is still watched today.",
+   "start": 54.969,
+   "end": 57.171,
+   "duration": 2.203,
+   "words": 8
+  },
+  {
+   "sentence": "The water that ran backwards had to go somewhere.",
+   "start": 57.171,
+   "end": 59.295,
+   "duration": 2.124,
+   "words": 9
+  },
+  {
+   "sentence": "It filled a sunken stretch of land and made a new lake, Reelfoot Lake, eighteen miles long.",
+   "start": 59.295,
+   "end": 63.631,
+   "duration": 4.336,
+   "words": 17
+  },
+  {
+   "sentence": "Two hundred years later, it is still there, trees that stood on dry land now rising out of the water.",
+   "start": 63.631,
+   "end": 68.073,
+   "duration": 4.442,
+   "words": 20
+  }
+ ]
+}

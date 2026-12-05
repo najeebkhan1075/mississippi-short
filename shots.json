@@ -1,0 +1,84 @@
+{
+ "duration_s": 68.073,
+ "flash": [
+  120,
+  123
+ ],
+ "fps": 30,
+ "note": "Boundaries re-timed 2026-12-05 to voice/words.json sentence starts. Shot 1 hook, 2 setting, 3 quake/banks, 4 falls/boats, 5 snap (river reversed), 6 deadpan, 7 explanation (dam/bowl), 8 bowl analogy, 9 consequence, 10 callback (Reelfoot Lake).",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 120
+  },
+  {
+   "id": 2,
+   "a": 120,
+   "b": 362
+  },
+  {
+   "id": 3,
+   "a": 362,
+   "b": 557
+  },
+  {
+   "id": 4,
+   "a": 557,
+   "b": 730
+  },
+  {
+   "id": 5,
+   "a": 730,
+   "b": 940
+  },
+  {
+   "id": 6,
+   "a": 940,
+   "b": 1155
+  },
+  {
+   "id": 7,
+   "a": 1155,
+   "b": 1415
+  },
+  {
+   "id": 8,
+   "a": 1415,
+   "b": 1525
+  },
+  {
+   "id": 9,
+   "a": 1525,
+   "b": 1715
+  },
+  {
+   "id": 10,
+   "a": 1715,
+   "b": 2043
+  }
+ ],
+ "total_frames": 2043,
+ "xfade": [
+  [
+   116,
+   124
+  ],
+  [
+   936,
+   944
+  ],
+  [
+   1411,
+   1419
+  ],
+  [
+   1521,
+   1529
+  ],
+  [
+   1711,
+   1719
+  ]
+ ]
+}
